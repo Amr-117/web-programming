@@ -1,2 +1,7 @@
-# Web Programming
-Fork this repositry and update your readme file to including your name, id and year.
+Web Programming
+
+Student Name: Amr Mohammed
+
+Student ID: 250101782
+
+Year: Second Year
